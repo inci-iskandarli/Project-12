@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+         h1 {
+            font-style: oblique;
+            margin: 25px;
+        }
+
+        .box {
+            width: 150px;
+            height: 100px;
+            background: rgb(12, 179, 235);
+            border-radius: 10px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            font-weight: bold;
+            position: relative;
+            margin: 20px;
+            
+            
+        }
+
+         .box span {
+            position: absolute;
+        }
+          .op {
+            opacity: 0;
+        }
+
+        .box:hover .opacity {
+            opacity: 0;
+        }
+
+        .box:hover .op {
+            opacity: 1;
+        }
+        .box[opacity="0.2"]{
+            opacity: 0.2;
+        }
+        .box[opacity="0.4"]{
+            opacity: 0.4;
+        }
+        .box[opacity="0.6"]{
+            opacity: 0.6;
+        }
+        .box[opacity="0.8"]{
+            opacity: 0.8;
+        }
+        .box[opacity="1"]{
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Prepositions and opacity</h1>
+    <div class="box" opacity="0.2">
+        <span class="opacity"> opacity </span>
+        <span class="op"> 0.2</span>
+    </div>
+    <div class="box" opacity="0.4">
+        <span class="opacity"> opacity </span>
+        <span class="op"> 0.4</span>
+    </div>
+    <div class="box" opacity="0.6">
+        <span class="opacity"> opacity </span>
+        <span class="op"> 0.6</span>
+    </div>
+    <div class="box" opacity="0.8">
+        <span class="opacity"> opacity </span>
+        <span class="op"> 0.8</span>
+    </div>
+    <div class="box" opacity="1">
+        <span class="opacity"> opacity </span>
+        <span class="op"> 1</span>
+    </div>
+</body>
+</html>
